@@ -4,3 +4,9 @@
 > one more  
 > one more
 
+
+```c++
+some code
+```
+
+text with `some code`
