@@ -5,8 +5,8 @@
 > one more
 
 
-```c++
-some code
+```sql
+select * from t1;
 ```
 
 text with `some code`
